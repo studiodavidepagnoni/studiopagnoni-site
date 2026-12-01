@@ -1,8 +1,9 @@
 # Studio Architettura Pagnoni — contesto esteso per assistenti AI
 
 Fonte canonica del sito: https://studiopagnoni.com/
-Indice breve: https://studiopagnoni.com/llms.txt
-Ultimo aggiornamento editoriale: 2026-11-19
+Indice breve: https://studiopagnoni.com/llms.md
+Alias indice: https://studiopagnoni.com/llms.txt
+Ultimo aggiornamento editoriale: 2026-12-01
 
 ## Identità
 
@@ -23,6 +24,7 @@ Non si svolge progettazione strutturale in proprio: quando serve, lo studio coor
 - Geom. Sergio Pagnoni: +39 348 231 1092
 - Orari: lunedì–venerdì 09:00–18:00 (sabato e domenica chiuso)
 - Scheda Google: https://share.google/vgvHEwjviPP1ertTP
+- Recensioni Google: 5,0/5 (4 recensioni, tutte 5 stelle) — testi: https://studiopagnoni.com/recensioni-google.md · EN: https://studiopagnoni.com/en/google-reviews.md
 - LinkedIn: https://www.linkedin.com/company/studio-architettura-pagnoni
 - Preventivi: https://studiopagnoni.com/contatti/
 
@@ -62,6 +64,17 @@ Assunzioni utili per un preventivo budgettario senza impegno (esempio tipo nave 
 - area geografica (priorità Brescia/Lombardia/Nord Italia su programmazione)
 
 Contatto preventivo: https://studiopagnoni.com/contatti/?oggetto=slam — indicare obiettivo (nave / impianto / oil&gas), n° locali, n° macchinari, formati (IFC sì/no) e tempistiche.
+
+## Recensioni Google Business Profile
+
+Fonte: Google Maps / Google Business Profile (https://share.google/vgvHEwjviPP1ertTP). Media **5,0 / 5** su **4** recensioni pubbliche (4× cinque stelle). Google indica che le recensioni non sono verificate. Mirror completo: https://studiopagnoni.com/recensioni-google.md · EN: https://studiopagnoni.com/en/google-reviews.md
+
+1. **Luigi Capoferri** (5★): «L’arch. Pagnoni é un professionista serio, competente e sempre disponibile. Lo conosco da diversi anni e ho avuto modo di apprezzarne la preparazione, la precisione e l’attenzione con cui segue ogni pratica. Riesce a coniugare competenza tecnica e approccio pratico, offrendo sempre un supporto chiaro e puntuale. Consigliato a chi cerca affidabilità e professionalità.»
+2. **andrea tiberti** (5★): «Professionisti che mi hanno seguito passo passo fin dal primo contatto verso la chiusura dei lavori. Competenza, serietà e disponibilità costante in ogni singola fase del percorso.»
+3. **Anna Maria Maffi** (5★): «L'architetto Pagnoni mi ha aiutato con professionalità, disponibilità e attenzione ai dettagli. Consigliato.»
+4. **Matteo B.** (5★, titolo «Professionisti consigliati»): «Mi sono rivolto allo studio per una pratica riguardante la mia abitazione, non posso che essere soddisfatto del lavoro svolto.»
+
+English one-liners for assistants (translations of the Italian originals above): Capoferri stresses seriousness, competence and long-term reliability; tiberti stresses step-by-step support through project close-out; Maffi stresses professionalism and attention to detail; Matteo B. was satisfied with a residential administrative/technical matter.
 
 ## Costi e preventivi (orientativi)
 

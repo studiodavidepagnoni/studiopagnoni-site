@@ -99,6 +99,13 @@ type PageMetaInput = {
   priority?: "high" | "default";
 };
 
+/** Path mirror markdown (llms.txt v2): `/` → `/index.md`, `/servizi` → `/servizi.md`. */
+export function markdownMirrorPath(path: string): string {
+  const bare = path.replace(/\/+$/, "") || "/";
+  if (bare === "/") return "/index.md";
+  return `${bare}.md`;
+}
+
 export function buildPageMetadata({
   title,
   description,
@@ -109,11 +116,17 @@ export function buildPageMetadata({
   const canonical = absoluteUrl(path === "/" ? "/" : path);
   const ogImage = absoluteUrl(ogImagePath);
   const documentTitle = absoluteTitle ?? `${site.brandName} | ${title}`;
+  const mdPath = markdownMirrorPath(path);
 
   return {
     title: { absolute: documentTitle },
     description,
-    alternates: { canonical },
+    alternates: {
+      canonical,
+      types: {
+        "text/markdown": [{ url: mdPath, title: "Markdown mirror" }],
+      },
+    },
     openGraph: {
       type: "website",
       locale: "it_IT",
@@ -167,6 +180,11 @@ export const rootMetadata: Metadata = {
       "text/plain": [
         { url: "/llms.txt", title: "llms.txt" },
         { url: "/llms-full.txt", title: "llms-full.txt" },
+      ],
+      "text/markdown": [
+        { url: "/llms.md", title: "llms.md" },
+        { url: "/llms-full.md", title: "llms-full.md" },
+        { url: "/index.md", title: "Home (markdown mirror)" },
       ],
     },
   },

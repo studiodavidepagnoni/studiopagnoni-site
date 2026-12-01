@@ -286,6 +286,7 @@ export function SiteHeader() {
           <div className={`flex min-h-[72px] items-center justify-between gap-3 py-2 sm:min-h-[84px] md:min-h-[96px] ${layoutContentMaxClass}`}>
             <Link
               href={homeHref}
+              data-no-view-transition
               className="group flex min-w-0 max-w-[min(100%,25.3rem)] shrink items-center sm:max-w-[29.9rem] md:max-w-[34.5rem]"
               aria-label={`${site.name} — home`}
               title={`${site.name} — home`}

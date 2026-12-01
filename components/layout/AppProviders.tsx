@@ -2,6 +2,7 @@
 
 import dynamic from "next/dynamic";
 import { useEffect, useState, type ReactNode } from "react";
+import { RouteDocumentState } from "@/components/layout/RouteDocumentState";
 import { HERO_VIDEO_MEDIA_QUERY } from "@/lib/utils/useClientMedia";
 import { scheduleIdle } from "@/lib/utils/scheduleIdle";
 
@@ -43,6 +44,7 @@ export function AppProviders({ children }: { children: ReactNode }) {
 
   return (
     <>
+      <RouteDocumentState />
       {viewTransitions ? <ViewTransitionBridge /> : null}
       {motionFx ? <ScrollReveal /> : null}
       {children}

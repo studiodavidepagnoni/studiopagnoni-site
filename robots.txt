@@ -1,6 +1,7 @@
 # Studio Architettura Pagnoni — https://studiopagnoni.com
 # Rilievi laser scanner SLAM e topografia — Franciacorta, provincia di Brescia, Nord Italia
-# Contesto per assistenti AI: /llms.txt e /llms-full.txt
+# Contesto per assistenti AI: /llms.md · /llms-full.md (mirror anche .txt)
+# Markdown mirror pagine: /index.md, /servizi.md, … (cartella md-mirrors/)
 
 User-agent: *
 Allow: /

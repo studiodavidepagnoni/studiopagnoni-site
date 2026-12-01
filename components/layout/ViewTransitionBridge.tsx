@@ -2,14 +2,25 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
+import { resolveStaticPageHero } from "@/lib/config/pageHeroConfig";
 import { basePath, toInternalPath } from "@/lib/utils/basePath";
 import { isHomePath } from "@/lib/utils/isHomePath";
 import { normalizePathname } from "@/lib/utils/normalizePathname";
+
+function hidePageHeroes() {
+  document.querySelectorAll<HTMLElement>("[data-page-hero]").forEach((el) => {
+    el.hidden = true;
+    el.style.setProperty("display", "none", "important");
+  });
+}
 
 /**
  * Intercetta i click su link interni e usa document.startViewTransition
  * quando disponibile (Chrome 111+, Edge) per transizioni tra pagine meno brusche.
  * Rispetta prefers-reduced-motion (navigazione immediata senza VT).
+ *
+ * Mai VT verso home / da bandiera pagina: lo snapshot della foto resterebbe
+ * sopra al video hero della home.
  */
 export function ViewTransitionBridge() {
   const router = useRouter();
@@ -27,7 +38,6 @@ export function ViewTransitionBridge() {
       const anchor = start?.closest("a[href]");
       if (!anchor) return;
 
-      if (anchor.hasAttribute("data-no-view-transition")) return;
       if (anchor.getAttribute("target") === "_blank") return;
       if (anchor.hasAttribute("download")) return;
 
@@ -43,6 +53,8 @@ export function ViewTransitionBridge() {
 
       if (url.origin !== window.location.origin) return;
 
+      if (anchor.hasAttribute("data-no-view-transition")) return;
+
       // GitHub Pages (sottocartella): navigazione nativa — evita doppio basePath con router.push.
       if (basePath) return;
 
@@ -51,13 +63,23 @@ export function ViewTransitionBridge() {
       if (pathQuery === here && url.hash) return;
 
       e.preventDefault();
+      const destPath = normalizePathname(url.pathname);
       const dest = `${toInternalPath(url.pathname)}${url.search}${url.hash}`;
+      const goingHome = isHomePath(destPath);
+      const leavingPageHero = Boolean(document.querySelector("[data-page-hero]"));
+      const enteringPageHero = Boolean(resolveStaticPageHero(destPath)) || destPath.startsWith("/progetti/");
+
+      /** Bandiera interna + video home non possono condividere una view transition. */
+      const skipViewTransition = goingHome || leavingPageHero || enteringPageHero;
+
+      if (goingHome || leavingPageHero) {
+        hidePageHeroes();
+        if (goingHome) window.scrollTo(0, 0);
+      }
 
       const go = () => nav(dest);
       const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       const doc = document as Document & { startViewTransition?: (cb: () => void) => { finished: Promise<void> } };
-      /** Verso home: niente VT — evita che la bandiera della pagina precedente resti sopra al video. */
-      const skipViewTransition = isHomePath(normalizePathname(url.pathname));
 
       if (!reduced && !skipViewTransition && typeof doc.startViewTransition === "function") {
         doc.startViewTransition(go);

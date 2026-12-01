@@ -56,7 +56,9 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <CspMeta />
-        <link rel="describedby" href={`${siteOrigin}/llms.txt`} title="LLM site index" />
+        <link rel="describedby" href={`${siteOrigin}/llms.md`} title="LLM site index" />
+        <link rel="alternate" type="text/markdown" href={`${siteOrigin}/llms.md`} title="llms.md" />
+        <link rel="alternate" type="text/markdown" href={`${siteOrigin}/llms-full.md`} title="llms-full.md" />
         <link rel="alternate" type="text/plain" href={`${siteOrigin}/llms.txt`} title="llms.txt" />
         <link rel="alternate" type="text/plain" href={`${siteOrigin}/llms-full.txt`} title="llms-full.txt" />
       </head>

@@ -2,6 +2,8 @@
 
 > Studio di architettura e geometra a Bornato (Cazzago San Martino, BS), in Franciacorta: progettazione, topografia, pratiche catastali e laser scanner SLAM dal 1988.
 
+Base URL: https://studiopagnoni.com/
+
 ## Fatti essenziali (per citazioni)
 
 - **Chi**: Studio Architettura Pagnoni — Arch. Davide Pagnoni (progettazione) e Geom. Sergio Pagnoni (topografia e catasto).
@@ -15,25 +17,27 @@
 - **Sito**: https://studiopagnoni.com/
 - **LinkedIn**: https://www.linkedin.com/company/studio-architettura-pagnoni
 - **Google Maps**: https://share.google/vgvHEwjviPP1ertTP
-- **Contesto esteso**: https://studiopagnoni.com/llms-full.txt
+- **Recensioni Google**: **5,0 / 5** su **4** recensioni (tutte 5 stelle). Testi: [recensioni-google.md](recensioni-google.md)
+- **Contesto esteso**: https://studiopagnoni.com/llms-full.md
 
 Studio Architettura Pagnoni è uno **studio di architettura** a Bornato (Cazzago San Martino, BS), in Franciacorta, con una componente **geometra** forte e operativa. L’**Arch. Davide Pagnoni** guida la progettazione architettonica e il coordinamento delle pratiche; il **Geom. Sergio Pagnoni** segue topografia, rilievi di campagna, divisioni e frazionamenti catastali, successioni e divisioni ereditarie, confini, DOCFA/tipi mappali, GNSS RTK e stazione totale. Insieme integrano laser scanner SLAM mobile (CHCNAV RS10), nuvole di punti e as-built, progettazione del verde, urbanistica e sicurezza cantieri (CSP/CSE). Il rilievo 3D si applica anche a **navi e imbarcazioni**, **impianti industriali**, **sale macchine** e ambiti **oil&gas** (stazioni, terminal, skid), con restituzione nuvola e, su richiesta, **modello IFC con asset tag / targhe**.
 
 ## Pagine principali
 
-- [Home](https://studiopagnoni.com/): Panoramica dello studio e servizi
-- [Servizi](https://studiopagnoni.com/servizi/): Architettura, topografia, SLAM, verde, urbanistica e assistenza
-- [Chi siamo](https://studiopagnoni.com/chi-siamo/): Profilo dello studio dal 1988
-- [Contatti](https://studiopagnoni.com/contatti/): Preventivi, telefono, email e mappa
-- [Progetti](https://studiopagnoni.com/progetti/): Casi di rilievo SLAM e digitalizzazione 3D
+- [Home](index.md): Panoramica dello studio e servizi
+- [Servizi](servizi.md): Architettura, topografia, SLAM, verde, urbanistica e assistenza
+- [Chi siamo](chi-siamo.md): Profilo dello studio dal 1988
+- [Contatti](contatti.md): Preventivi, telefono, email e mappa
+- [Recensioni Google](recensioni-google.md): 5,0/5 · 4 recensioni pubbliche (testi IT)
+- [Progetti](progetti.md): Casi di rilievo SLAM e digitalizzazione 3D
 
 ## Laser scanner SLAM
 
-- [Laser scanner SLAM](https://studiopagnoni.com/laser-scanner-slam/): Pagina servizio (menu Laser Scanning)
-- [Rilievi laser SLAM a Brescia](https://studiopagnoni.com/rilievi-laser-scanner-slam-brescia/): Landing locale Franciacorta e provincia di Brescia
-- [Rilievi laser SLAM in Lombardia](https://studiopagnoni.com/rilievi-laser-scanner-slam-lombardia/): Landing regionale multi-provincia
-- [Rilievi 3D per studi di architettura](https://studiopagnoni.com/rilievi-3d-per-studi-di-architettura/): Outsourcing nuvole e DWG per altri studi
-- [Preventivo SLAM](https://studiopagnoni.com/contatti/?oggetto=slam): Modulo contatti con oggetto rilievo SLAM
+- [Laser scanner SLAM](laser-scanner-slam.md): Pagina servizio (menu Laser Scanning)
+- [Rilievi laser SLAM a Brescia](rilievi-laser-scanner-slam-brescia.md): Landing locale Franciacorta e provincia di Brescia
+- [Rilievi laser SLAM in Lombardia](rilievi-laser-scanner-slam-lombardia.md): Landing regionale multi-provincia
+- [Rilievi 3D per studi di architettura](rilievi-3d-per-studi-di-architettura.md): Outsourcing nuvole e DWG per altri studi
+- [Preventivo SLAM](contatti.md): Modulo contatti con oggetto rilievo SLAM (HTML: /contatti/?oggetto=slam)
 
 ## Navi, impianti industriali e oil & gas (rilievi 3D)
 
@@ -47,8 +51,8 @@ Ambiti di rilievo laser scanner 3D / SLAM oltre all’edilizia civile:
 
 ## Topografia e architettura
 
-- [Topografia e rilievi](https://studiopagnoni.com/topografia/): GNSS RTK, stazione totale, planimetrie e cantieri (geometra in Franciacorta)
-- [Architettura in Franciacorta](https://studiopagnoni.com/architettura-franciacorta/): Concept, esecutivo e pratiche edilizie
+- [Topografia e rilievi](topografia.md): GNSS RTK, stazione totale, planimetrie e cantieri (geometra in Franciacorta)
+- [Architettura in Franciacorta](architettura-franciacorta.md): Concept, esecutivo e pratiche edilizie
 
 ## English
 
@@ -58,20 +62,24 @@ Ambiti di rilievo laser scanner 3D / SLAM oltre all’edilizia civile:
 
 SLAM / 3D laser scanning also covers **ships and vessels**, **industrial plants**, **engine / plant rooms**, and **oil & gas stations / terminals / skids** (pipeline-related plant areas). Deliverables: point clouds (E57/LAS/LAZ), DWG/DXF, and on request **asset-tagged IFC** models (equipment linked to nameplates/tags). Quotes can separate (A) 3D capture and (B) tagged IFC modelling. Budget indications are without obligation; share approximate rooms/spaces, machine count, access windows and required LOD/formats.
 
-- [Home (EN)](https://studiopagnoni.com/en/): Overview and services
-- [Services](https://studiopagnoni.com/en/servizi/): Architecture, surveying, SLAM, landscape, planning
-- [Architecture in Franciacorta](https://studiopagnoni.com/en/architettura-franciacorta/): Architectural design landing
-- [Surveying](https://studiopagnoni.com/en/topografia/): GNSS RTK, total station, site surveys
-- [SLAM laser scanning](https://studiopagnoni.com/en/laser-scanner-slam/): Mobile 3D surveys, point clouds, as-built
-- [SLAM in Brescia](https://studiopagnoni.com/en/rilievi-laser-scanner-slam-brescia/): Local landing
-- [SLAM in Lombardy](https://studiopagnoni.com/en/rilievi-laser-scanner-slam-lombardia/): Regional landing
-- [3D surveys for architecture studios](https://studiopagnoni.com/en/rilievi-3d-per-studi-di-architettura/)
-- [About](https://studiopagnoni.com/en/chi-siamo/): Practice profile since 1988
-- [Projects](https://studiopagnoni.com/en/progetti/): SLAM case studies
-- [Contact](https://studiopagnoni.com/en/contatti/): Quotes and details
+**Google reviews:** **5.0 / 5** from **4** public reviews (all five stars). Full texts (IT originals + EN translations): [google-reviews.md](en/google-reviews.md) · listing https://share.google/vgvHEwjviPP1ertTP
+
+- [Home (EN)](en/index.md): Overview and services
+- [Services](en/servizi.md): Architecture, surveying, SLAM, landscape, planning
+- [Architecture in Franciacorta](en/architettura-franciacorta.md): Architectural design landing
+- [Surveying](en/topografia.md): GNSS RTK, total station, site surveys
+- [SLAM laser scanning](en/laser-scanner-slam.md): Mobile 3D surveys, point clouds, as-built
+- [SLAM in Brescia](en/rilievi-laser-scanner-slam-brescia.md): Local landing
+- [SLAM in Lombardy](en/rilievi-laser-scanner-slam-lombardia.md): Regional landing
+- [3D surveys for architecture studios](en/rilievi-3d-per-studi-di-architettura.md)
+- [About](en/chi-siamo.md): Practice profile since 1988
+- [Projects](en/progetti.md): SLAM case studies
+- [Contact](en/contatti.md): Quotes and details
+- [Google reviews (EN)](en/google-reviews.md): 5.0/5 · 4 public reviews
 
 ## Optional
 
-- [Privacy e cookie](https://studiopagnoni.com/privacy-policy/): Informativa GDPR e preferenze cookie
-- [Privacy (EN)](https://studiopagnoni.com/en/privacy-policy/)
-- [llms-full.txt](https://studiopagnoni.com/llms-full.txt): Contesto esteso per assistenti AI
+- [Privacy e cookie](privacy-policy.md): Informativa GDPR e preferenze cookie
+- [Privacy (EN)](en/privacy-policy.md)
+- [llms-full.md](llms-full.md): Contesto esteso per assistenti AI
+- [llms.txt](llms.txt): Stesso indice in `.txt` (alias)

@@ -1,7 +1,8 @@
 /**
  * Sincronizza contenuti statici per Next.js:
  * - assets/ → public/assets/
- * - robots.txt, sitemap.xml, llms.txt, llms-full.txt se presenti
+ * - robots.txt, sitemap.xml, llms.txt / llms.md (+ full) se presenti
+ * - md-mirrors/ → public/ (markdown mirror pagine, llms.txt v2)
  */
 const { spawnSync } = require("child_process");
 const fs = require("fs");
@@ -33,6 +34,26 @@ for (const extra of ["favicon.ico", "robots.txt", "sitemap.xml", "llms.txt", "ll
     fs.copyFileSync(p, path.join(root, "public", extra));
     console.log(`[sync-static] ${extra} → public/${extra}`);
   }
+}
+
+/** Mirror `.md` degli indici llms (stesso contenuto dei `.txt`). */
+for (const base of ["llms", "llms-full"]) {
+  const txt = path.join(root, `${base}.txt`);
+  if (!fs.existsSync(txt)) continue;
+  const mdRoot = path.join(root, `${base}.md`);
+  const mdPublic = path.join(root, "public", `${base}.md`);
+  fs.copyFileSync(txt, mdRoot);
+  fs.copyFileSync(txt, mdPublic);
+  console.log(`[sync-static] ${base}.txt → ${base}.md (+ public/)`);
+}
+
+/** Markdown mirror delle pagine (llms.txt v2). */
+const mdMirrors = path.join(root, "md-mirrors");
+if (fs.existsSync(mdMirrors)) {
+  fs.cpSync(mdMirrors, path.join(root, "public"), { recursive: true });
+  console.log("[sync-static] md-mirrors/ → public/");
+} else {
+  console.warn("[sync-static] Cartella md-mirrors/ assente.");
 }
 
 console.log("[sync-static] Completato.");
