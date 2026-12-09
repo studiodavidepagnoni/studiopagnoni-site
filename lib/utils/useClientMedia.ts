@@ -3,8 +3,12 @@
 import { useSyncExternalStore } from "react";
 import { networkInformation, prefersSaveData } from "@/lib/utils/connection";
 
-/** Desktop con puntatore fine: abilita carousel hero completo. */
-export const HERO_VIDEO_MEDIA_QUERY = "(min-width: 1025px) and (hover: hover)";
+/**
+ * Desktop layout/video hero (viewport).
+ * Niente `(hover: hover)`: su iPad landscape / laptop touch escludeva i video
+ * (né mobile né desktop → solo poster statici).
+ */
+export const HERO_VIDEO_MEDIA_QUERY = "(min-width: 1025px)";
 
 /** Layout compatto — allineato a CSS/placeholder hero (`max-width: 1024px`). */
 export const HERO_MOBILE_MEDIA_QUERY = "(max-width: 1024px)";

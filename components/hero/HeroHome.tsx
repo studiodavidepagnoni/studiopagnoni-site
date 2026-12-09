@@ -78,7 +78,8 @@ export function HeroHome() {
     [],
   );
 
-  const canUseDesktopVideo = heroUsesVideo && !saveData && !reducedMotion;
+  // Video per viewport: desktop ≥1025px, mobile ≤1024px. saveData/reducedMotion restano i kill-switch.
+  const canUseDesktopVideo = !isMobile && heroUsesVideo && !saveData && !reducedMotion;
   const canUseMobileVideo = isMobile && !saveData && !reducedMotion;
   const showVideoBackground = canUseDesktopVideo && videoUnlocked;
   const mediaPaused = !pageVisible || !heroInView;

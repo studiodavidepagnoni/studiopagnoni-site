@@ -11,11 +11,14 @@ export function networkInformation(): NetworkInformationLite | undefined {
   return (navigator as Navigator & { connection?: NetworkInformationLite }).connection;
 }
 
-/** Risparmio dati esplicito o rete molto lenta → hero senza download video. */
+/**
+ * Risparmio dati esplicito o rete pessima → hero senza download video.
+ * Non usare `3g`: Chrome lo riporta spesso anche su Wi‑Fi decente e spegneva i video in home.
+ */
 export function prefersSaveData(): boolean {
   const conn = networkInformation();
   if (!conn) return false;
   if (conn.saveData) return true;
   const type = conn.effectiveType;
-  return type === "slow-2g" || type === "2g" || type === "3g" || type === "slow-4g";
+  return type === "slow-2g" || type === "2g";
 }
